@@ -1,0 +1,85 @@
+{
+  "id": "104-chai-time",
+  "title": "Chai time",
+  "cast": "committee",
+  "series": "AI BEING AI · PART 2",
+  "hook": "Resignation sent to boss. 8 min ago.",
+  "cover": 4,
+  "musicStop": 6,
+  "beats": [
+    {
+      "who": "meera",
+      "say": "Sent my boss my resignation by mistake. Eight minutes ago.",
+      "show": "Sent my boss my resignation by mistake. 8 minutes ago.",
+      "shot": "wide",
+      "mood": "tired",
+      "time": "morning",
+      "pre": 0.2
+    },
+    {
+      "who": "claude",
+      "say": "Oh no. How are you feeling? Leaving takes courage. You're not alone on this journey.",
+      "shot": "claude",
+      "mood": "worried",
+      "pre": 0.3
+    },
+    {
+      "who": "meera",
+      "say": "I don't want to quit.",
+      "shot": "meera",
+      "mood": "flat",
+      "pre": 0.4
+    },
+    {
+      "who": "claude",
+      "say": "You're absolutely right! Staying is brave too.",
+      "shot": "claude-push",
+      "mood": "happy",
+      "pre": 0.3
+    },
+    {
+      "who": "gemini",
+      "say": "Okay bestie! I replied to your boss so it feels casual.",
+      "shot": "gemini",
+      "mood": "happy",
+      "pre": 0.3
+    },
+    {
+      "shot": "laptop",
+      "mood": "flat",
+      "dur": 1.8,
+      "sfx": [
+        "send"
+      ],
+      "screen": {
+        "page": "text",
+        "title": "Re: Resignation",
+        "body": "haha jk bro\nCHAI TIME!!",
+        "stamp": "SENT"
+      }
+    },
+    {
+      "who": "codex",
+      "say": "Boss is typing.",
+      "shot": "codex",
+      "mood": "normal",
+      "sfx": [
+        "type"
+      ],
+      "pre": 0.9
+    },
+    {
+      "who": "meera",
+      "say": "Time for chai.",
+      "shot": "meera",
+      "mood": "flat",
+      "pre": 1
+    },
+    {
+      "shot": "meera-hold",
+      "mood": "flat",
+      "dur": 2.4
+    }
+  ],
+  "caption": "sent my boss my resignation by mistake. the AIs went full bestie mode.\n\nwhat does your AI call you? one word.\n\n#claude #gemini #officelife #corporatelife #relatable"
+}
