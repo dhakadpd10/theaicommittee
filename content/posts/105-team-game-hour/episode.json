@@ -1,0 +1,135 @@
+{
+  "id": "105-team-game-hour",
+  "title": "Team game hour",
+  "cast": "committee",
+  "series": "OFFICE WITH AI · PART 3",
+  "hook": "Team game hour in 10 min. Nothing ready.",
+  "cover": 6,
+  "musicStop": 7,
+  "beats": [
+    {
+      "who": "meera",
+      "say": "Team game hour in ten minutes. Make me one tiny game.",
+      "show": "Team game hour in 10 minutes. Make me one tiny game.",
+      "shot": "wide",
+      "mood": "tired",
+      "time": "morning",
+      "pre": 0.2
+    },
+    {
+      "who": "codex",
+      "say": "Done. Forty levels.",
+      "show": "Done. 40 levels.",
+      "shot": "codex",
+      "mood": "normal",
+      "pre": 0.3,
+      "sfx": [
+        "type"
+      ],
+      "screen": {
+        "page": "text",
+        "title": "ESCAPE THE 4:59 MEETING",
+        "body": "Level 1 of 40\nStart: your desk\nGoal: reach the lift before 4:59\nBlocked by: the printer queue"
+      }
+    },
+    {
+      "who": "gemini",
+      "say": "Your boss is the final level! I used the team photos and sent it to everyone!",
+      "shot": "gemini-push",
+      "mood": "happy",
+      "pre": 0.3,
+      "sfx": [
+        "send"
+      ],
+      "screen": {
+        "page": "text",
+        "title": "ESCAPE THE 4:59 MEETING",
+        "body": "Level 1 of 40\nPlayers: the whole office (from Team Photos)\nFinal level: THE BOSS\nLink sent to: everyone",
+        "stamp": "SENT"
+      }
+    },
+    {
+      "who": "claude",
+      "say": "I added a three page consent screen. Sorry for the delay. So sorry.",
+      "show": "I added a 3-page consent screen. Sorry for the delay. So sorry.",
+      "shot": "claude",
+      "mood": "worried",
+      "pre": 0.4,
+      "screen": {
+        "page": "text",
+        "title": "Before you play (page 1 of 3)",
+        "body": "Please confirm you are happy to be a character.\nPlease confirm you have had some water.\nPlease confirm you understand this is a game."
+      }
+    },
+    {
+      "who": "meera",
+      "say": "Nobody can start it.",
+      "shot": "meera",
+      "mood": "flat",
+      "pre": 0.6
+    },
+    {
+      "who": "claude",
+      "say": "So sorry. I added a fourth page explaining the delay.",
+      "show": "So sorry. I added a 4th page explaining the delay.",
+      "shot": "claude-push",
+      "mood": "small",
+      "pre": 0.4,
+      "screen": {
+        "page": "text",
+        "title": "Before you play (page 4 of 4)",
+        "body": "Why this is taking so long:\nI wanted to be careful.\nI am very sorry."
+      }
+    },
+    {
+      "who": "meera",
+      "say": "Twenty minutes in. I'm last in my own game.",
+      "show": "20 minutes in. I'm last in my own game.",
+      "shot": "wide",
+      "mood": "flat",
+      "pre": 0.8,
+      "screen": {
+        "page": "text",
+        "title": "Leaderboard",
+        "body": "1. Boss    98,400\n2. Intern    61,200\n3. Rahul    44,900\n...\n14. Meera    120"
+      }
+    },
+    {
+      "who": "gemini",
+      "say": "Your boss loved it! He replied to everyone!",
+      "shot": "gemini",
+      "mood": "happy",
+      "pre": 0.4,
+      "screen": {
+        "page": "text",
+        "title": "From: Boss",
+        "body": "Great initiative!\nMake one for the client.\nMonday."
+      }
+    },
+    {
+      "shot": "laptop",
+      "mood": "flat",
+      "dur": 2.2
+    },
+    {
+      "who": "meera",
+      "say": "So that's my weekend.",
+      "shot": "meera",
+      "mood": "flat",
+      "pre": 1
+    },
+    {
+      "who": "twin",
+      "say": "And Sunday.",
+      "shot": "gemini",
+      "mood": "smug",
+      "pre": 0.8
+    },
+    {
+      "shot": "meera-hold",
+      "mood": "flat",
+      "dur": 2.4
+    }
+  ],
+  "caption": "asked for one tiny game for team fun hour. now it's a client deliverable.\n\nwhich one is your AI: no questions, sends it to everyone, or a 3-page disclaimer?\n\n#codex #gemini #officelife #corporatelife #worklife"
+}
